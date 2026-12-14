@@ -1,6 +1,6 @@
 {
-  "id": "0a8080cf-090a-4b9e-af1b-141c79d235f2",
-  "competitor_id": "260a3863-374f-471f-94e5-b2ebc599b587",
+  "id": "29a09e11-1682-46a5-814d-f9e33209e31a",
+  "competitor_id": "b9654015-0a8f-4982-a425-cf2a7dc06591",
   "company_profile": {
     "name": "Sanity",
     "website": "https://www.sanity.io",
@@ -45,41 +45,41 @@
   "field_freshness": [
     {
       "field_name": "company_profile",
-      "last_updated": "2026-12-12T17:27:37.736704Z",
-      "last_confirmed": "2026-12-12T17:27:37.736704Z",
+      "last_updated": "2026-12-14T17:13:22.444090Z",
+      "last_confirmed": "2026-12-14T17:13:22.444090Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "positioning",
-      "last_updated": "2026-12-12T17:27:37.736704Z",
-      "last_confirmed": "2026-12-12T17:27:37.736704Z",
+      "last_updated": "2026-12-14T17:13:22.444090Z",
+      "last_confirmed": "2026-12-14T17:13:22.444090Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "analysis",
-      "last_updated": "2026-12-12T17:27:37.736704Z",
-      "last_confirmed": "2026-12-12T17:27:37.736704Z",
+      "last_updated": "2026-12-14T17:13:22.444090Z",
+      "last_confirmed": "2026-12-14T17:13:22.444090Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "feature_launches",
-      "last_updated": "2026-12-12T17:27:37.736704Z",
-      "last_confirmed": "2026-12-12T17:27:37.736704Z",
+      "last_updated": "2026-12-14T17:13:22.444090Z",
+      "last_confirmed": "2026-12-14T17:13:22.444090Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "all_sources",
-      "last_updated": "2026-12-12T17:27:37.736704Z",
-      "last_confirmed": "2026-12-12T17:27:37.736704Z",
+      "last_updated": "2026-12-14T17:13:22.444090Z",
+      "last_confirmed": "2026-12-14T17:13:22.444090Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     }
   ],
-  "created_at": "2026-12-12T17:27:37.736637Z",
-  "updated_at": "2026-12-12T17:27:37.736637Z",
+  "created_at": "2026-12-14T17:13:22.444035Z",
+  "updated_at": "2026-12-14T17:13:22.444035Z",
   "version": 1
 }

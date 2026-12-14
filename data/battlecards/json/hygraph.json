@@ -1,6 +1,6 @@
 {
-  "id": "718be4e8-7028-47a4-9073-cc4a1de0f197",
-  "competitor_id": "6b719934-f23b-4288-b4d2-11e56612c3d3",
+  "id": "43219266-5cdc-4824-ab06-ead703a0ce77",
+  "competitor_id": "54a68775-57b5-4163-8d22-229c17f51db4",
   "company_profile": {
     "name": "Hygraph",
     "website": "https://hygraph.com",
@@ -45,41 +45,41 @@
   "field_freshness": [
     {
       "field_name": "company_profile",
-      "last_updated": "2026-12-12T17:27:34.689003Z",
-      "last_confirmed": "2026-12-12T17:27:34.689003Z",
+      "last_updated": "2026-12-14T17:13:18.477884Z",
+      "last_confirmed": "2026-12-14T17:13:18.477884Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "positioning",
-      "last_updated": "2026-12-12T17:27:34.689003Z",
-      "last_confirmed": "2026-12-12T17:27:34.689003Z",
+      "last_updated": "2026-12-14T17:13:18.477884Z",
+      "last_confirmed": "2026-12-14T17:13:18.477884Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "analysis",
-      "last_updated": "2026-12-12T17:27:34.689003Z",
-      "last_confirmed": "2026-12-12T17:27:34.689003Z",
+      "last_updated": "2026-12-14T17:13:18.477884Z",
+      "last_confirmed": "2026-12-14T17:13:18.477884Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "feature_launches",
-      "last_updated": "2026-12-12T17:27:34.689003Z",
-      "last_confirmed": "2026-12-12T17:27:34.689003Z",
+      "last_updated": "2026-12-14T17:13:18.477884Z",
+      "last_confirmed": "2026-12-14T17:13:18.477884Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "all_sources",
-      "last_updated": "2026-12-12T17:27:34.689003Z",
-      "last_confirmed": "2026-12-12T17:27:34.689003Z",
+      "last_updated": "2026-12-14T17:13:18.477884Z",
+      "last_confirmed": "2026-12-14T17:13:18.477884Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     }
   ],
-  "created_at": "2026-12-12T17:27:34.688894Z",
-  "updated_at": "2026-12-12T17:27:34.688894Z",
+  "created_at": "2026-12-14T17:13:18.477782Z",
+  "updated_at": "2026-12-14T17:13:18.477782Z",
   "version": 1
 }

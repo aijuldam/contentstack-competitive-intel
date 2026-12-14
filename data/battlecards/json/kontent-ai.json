@@ -1,6 +1,6 @@
 {
-  "id": "350d6808-8102-4709-93e8-a6d20ba65656",
-  "competitor_id": "04d613f1-b531-4c60-88b6-4c522c3cc29a",
+  "id": "9879b1fd-6c98-4f3c-9241-2d918da6de75",
+  "competitor_id": "3b399814-781e-41c2-b020-21f31ee9e237",
   "company_profile": {
     "name": "Kontent.ai",
     "website": "https://kontent.ai",
@@ -45,41 +45,41 @@
   "field_freshness": [
     {
       "field_name": "company_profile",
-      "last_updated": "2026-12-12T17:27:35.151604Z",
-      "last_confirmed": "2026-12-12T17:27:35.151604Z",
+      "last_updated": "2026-12-14T17:13:19.616450Z",
+      "last_confirmed": "2026-12-14T17:13:19.616450Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "positioning",
-      "last_updated": "2026-12-12T17:27:35.151604Z",
-      "last_confirmed": "2026-12-12T17:27:35.151604Z",
+      "last_updated": "2026-12-14T17:13:19.616450Z",
+      "last_confirmed": "2026-12-14T17:13:19.616450Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "analysis",
-      "last_updated": "2026-12-12T17:27:35.151604Z",
-      "last_confirmed": "2026-12-12T17:27:35.151604Z",
+      "last_updated": "2026-12-14T17:13:19.616450Z",
+      "last_confirmed": "2026-12-14T17:13:19.616450Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "feature_launches",
-      "last_updated": "2026-12-12T17:27:35.151604Z",
-      "last_confirmed": "2026-12-12T17:27:35.151604Z",
+      "last_updated": "2026-12-14T17:13:19.616450Z",
+      "last_confirmed": "2026-12-14T17:13:19.616450Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "all_sources",
-      "last_updated": "2026-12-12T17:27:35.151604Z",
-      "last_confirmed": "2026-12-12T17:27:35.151604Z",
+      "last_updated": "2026-12-14T17:13:19.616450Z",
+      "last_confirmed": "2026-12-14T17:13:19.616450Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     }
   ],
-  "created_at": "2026-12-12T17:27:35.151537Z",
-  "updated_at": "2026-12-12T17:27:35.151537Z",
+  "created_at": "2026-12-14T17:13:19.616381Z",
+  "updated_at": "2026-12-14T17:13:19.616381Z",
   "version": 1
 }

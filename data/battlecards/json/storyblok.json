@@ -1,6 +1,6 @@
 {
-  "id": "66280284-af51-4dad-8554-dfbd6c3f2748",
-  "competitor_id": "a0f089cf-028e-4532-b267-c29e6c5dbba1",
+  "id": "c5ee06f7-2d64-480f-846a-3ac6eb39ad8d",
+  "competitor_id": "092f68ae-18cf-4b6e-85a1-20785fbabbaa",
   "company_profile": {
     "name": "Storyblok",
     "website": "https://www.storyblok.com",
@@ -45,41 +45,41 @@
   "field_freshness": [
     {
       "field_name": "company_profile",
-      "last_updated": "2026-12-26T08:31:41.565026Z",
-      "last_confirmed": "2026-12-26T08:31:41.565026Z",
+      "last_updated": "2026-12-27T09:18:18.428080Z",
+      "last_confirmed": "2026-12-27T09:18:18.428080Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "positioning",
-      "last_updated": "2026-12-26T08:31:41.565026Z",
-      "last_confirmed": "2026-12-26T08:31:41.565026Z",
+      "last_updated": "2026-12-27T09:18:18.428080Z",
+      "last_confirmed": "2026-12-27T09:18:18.428080Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "analysis",
-      "last_updated": "2026-12-26T08:31:41.565026Z",
-      "last_confirmed": "2026-12-26T08:31:41.565026Z",
+      "last_updated": "2026-12-27T09:18:18.428080Z",
+      "last_confirmed": "2026-12-27T09:18:18.428080Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "feature_launches",
-      "last_updated": "2026-12-26T08:31:41.565026Z",
-      "last_confirmed": "2026-12-26T08:31:41.565026Z",
+      "last_updated": "2026-12-27T09:18:18.428080Z",
+      "last_confirmed": "2026-12-27T09:18:18.428080Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     },
     {
       "field_name": "all_sources",
-      "last_updated": "2026-12-26T08:31:41.565026Z",
-      "last_confirmed": "2026-12-26T08:31:41.565026Z",
+      "last_updated": "2026-12-27T09:18:18.428080Z",
+      "last_confirmed": "2026-12-27T09:18:18.428080Z",
       "staleness_threshold_days": 30,
       "is_stale": false
     }
   ],
-  "created_at": "2026-12-26T08:31:41.564961Z",
-  "updated_at": "2026-12-26T08:31:41.564961Z",
+  "created_at": "2026-12-27T09:18:18.428029Z",
+  "updated_at": "2026-12-27T09:18:18.428029Z",
   "version": 1
 }
